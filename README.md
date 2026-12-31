@@ -9,6 +9,9 @@ PodPlay is an online music player for Android built with Flutter. Stream music, 
 
 **Version:** 1.0.0+1
 
+> [!NOTE]
+> The PlayPod App (APK) is available on Release page
+
 ## Features
 
 - **Home**
