@@ -1,8 +1,9 @@
-# PodPlay
+<div align="center">
+  <img src="assets/icon.jpg" alt="Icon" width="100" style="border-radius: 50%;">
+  <h1>PodPlay</h1>
+</div>
 
-<p>
-  <img src="assets/icon.jpg" alt="PodPlay icon" width="112">
-</p>
+
 
 PodPlay is an online music player for Android built with Flutter. Stream music, create local playlists, revisit your listening history, and tune the sound with a 5-band equalizer.
 
@@ -39,8 +40,6 @@ PodPlay is an online music player for Android built with Flutter. Stream music, 
   - Background playback with media notification controls.
   - Saved audio and player preferences.
 
-- **About**
-  - App information, developer credits, social links, and source code link.
 
 ## Tech Stack
 
@@ -62,18 +61,17 @@ PodPlay is an online music player for Android built with Flutter. Stream music, 
 - Flutter SDK compatible with Dart `^3.12.2`
 - Android Studio or Xcode for the target platform
 - Internet connection for music search, home sections, and streaming
+### Downloading the code
 
-### Run Locally
+```bash
+git clone https://github.com/padmanabhpvdev/podplay.git
+```
+
+### Open the downloaded location and Run Locally
 
 ```bash
 flutter pub get
 flutter run
-```
-
-### Build Android APK
-
-```bash
-flutter build apk --release
 ```
 
 ### Regenerate Launcher Icons
@@ -135,8 +133,6 @@ test/
 - Email: <padmanabhpv2k04@gmail.com>
 - Telegram: <https://t.me/PadmanabhPV_DEVeloper>
 - Instagram: <https://www.instagram.com/padmanabh.in>
-
-The source code is available on GitHub via the developer's profile.
 
 ## Tests
 
